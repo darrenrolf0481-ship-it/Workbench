@@ -1,0 +1,6 @@
+{
+  "name": "Sage AI Brain & Project Scanner",
+  "description": "An interactive neural simulator for Sage/MacGyver neuromorphic architectures, integrated with a codebase visualizer, scanner, and system prompt repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
